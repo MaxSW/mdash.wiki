@@ -10,4 +10,4 @@ Welcome to the mdash wiki!
 + Selecting an action in one project unselects actions in all other projects.
 
 ### Version 1.0
-Initial version.
++ Initial version.
